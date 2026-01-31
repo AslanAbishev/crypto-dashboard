@@ -1,0 +1,172 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - heading "Crypto Dashboard" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Real-time cryptocurrency monitoring
+    - generic [ref=e9]:
+      - generic [ref=e10]: Live
+      - button "🔄 Refresh" [ref=e12] [cursor=pointer]
+  - generic [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]: 💰
+      - generic [ref=e18]:
+        - generic [ref=e19]: Total Market Cap
+        - generic [ref=e20]: $1.90T
+    - generic [ref=e21]:
+      - generic [ref=e22]: 📊
+      - generic [ref=e23]:
+        - generic [ref=e24]: 24h Volume
+        - generic [ref=e25]: $52.24B
+    - generic [ref=e26]:
+      - generic [ref=e27]: ₿
+      - generic [ref=e28]:
+        - generic [ref=e29]: BTC Dominance
+        - generic [ref=e30]: 52.3%
+    - generic [ref=e31]:
+      - generic [ref=e32]: 🪙
+      - generic [ref=e33]:
+        - generic [ref=e34]: Active Assets
+        - generic [ref=e35]: "8"
+  - generic [ref=e36]:
+    - heading "📈 Top Gainers" [level=3] [ref=e38]
+    - heading "📉 Top Losers" [level=3] [ref=e40]
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: 🔍
+          - textbox "Search cryptocurrencies..." [active] [ref=e47]: nonexistentcrypto123
+          - button "×" [ref=e48] [cursor=pointer]
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - generic [ref=e51]: Sort by
+            - combobox [ref=e52] [cursor=pointer]:
+              - option "Market Cap" [selected]
+              - option "Price"
+              - option "24h Change"
+              - option "Volume"
+          - generic [ref=e53]:
+            - generic [ref=e54]: Order
+            - combobox [ref=e55] [cursor=pointer]:
+              - option "Descending" [selected]
+              - option "Ascending"
+          - button "☆ All" [ref=e56] [cursor=pointer]
+        - generic [ref=e57]:
+          - generic [ref=e58]:
+            - generic [ref=e59]: Min Price
+            - spinbutton [ref=e60]
+          - generic [ref=e61]: "-"
+          - generic [ref=e62]:
+            - generic [ref=e63]: Max Price
+            - spinbutton [ref=e64]
+      - generic [ref=e67]:
+        - generic [ref=e68]: 🔍
+        - paragraph [ref=e69]: No cryptocurrencies found matching your criteria
+        - button "Clear Filters" [ref=e70] [cursor=pointer]
+    - complementary [ref=e71]:
+      - generic [ref=e73]:
+        - heading "Your Portfolio" [level=3] [ref=e74]
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]: Total Value
+            - generic [ref=e78]: $54,560.00
+          - generic [ref=e79]:
+            - generic [ref=e80]: P&L
+            - generic [ref=e81]:
+              - generic [ref=e82]: +$15,660.00
+              - generic [ref=e83]: (+40.26%)
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]:
+              - generic [ref=e87]: BTC
+              - generic [ref=e88]: Bitcoin
+            - generic [ref=e89]:
+              - generic [ref=e90]: "0.50"
+              - generic [ref=e91]: "@ $67,500.00"
+            - generic [ref=e92]:
+              - generic [ref=e93]: $33,750.00
+              - generic [ref=e94]: +50.00%
+            - generic [ref=e95]:
+              - button "Buy" [ref=e96] [cursor=pointer]
+              - button "Sell" [ref=e97] [cursor=pointer]
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - generic [ref=e100]: ETH
+              - generic [ref=e101]: Ethereum
+            - generic [ref=e102]:
+              - generic [ref=e103]: "5.00"
+              - generic [ref=e104]: "@ $3,450.00"
+            - generic [ref=e105]:
+              - generic [ref=e106]: $17,250.00
+              - generic [ref=e107]: +23.21%
+            - generic [ref=e108]:
+              - button "Buy" [ref=e109] [cursor=pointer]
+              - button "Sell" [ref=e110] [cursor=pointer]
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e113]: SOL
+              - generic [ref=e114]: Solana
+            - generic [ref=e115]:
+              - generic [ref=e116]: "20.00"
+              - generic [ref=e117]: "@ $178.00"
+            - generic [ref=e118]:
+              - generic [ref=e119]: $3,560.00
+              - generic [ref=e120]: +48.33%
+            - generic [ref=e121]:
+              - button "Buy" [ref=e122] [cursor=pointer]
+              - button "Sell" [ref=e123] [cursor=pointer]
+      - generic [ref=e125]:
+        - heading "Latest News" [level=3] [ref=e126]
+        - generic [ref=e127]:
+          - article [ref=e128]:
+            - generic "positive" [ref=e129]: 📈
+            - generic [ref=e130]:
+              - heading "Bitcoin Reaches New Monthly High Amid ETF Inflows" [level=4] [ref=e131]
+              - generic [ref=e132]:
+                - generic [ref=e133]: CryptoNews
+                - generic [ref=e134]: •
+                - generic [ref=e135]: 1h ago
+              - generic [ref=e137]: bitcoin
+          - article [ref=e138]:
+            - generic "positive" [ref=e139]: 📈
+            - generic [ref=e140]:
+              - heading "Ethereum Layer 2 Solutions See Record Activity" [level=4] [ref=e141]
+              - generic [ref=e142]:
+                - generic [ref=e143]: BlockchainToday
+                - generic [ref=e144]: •
+                - generic [ref=e145]: 2h ago
+              - generic [ref=e147]: ethereum
+          - article [ref=e148]:
+            - generic "negative" [ref=e149]: 📉
+            - generic [ref=e150]:
+              - heading "Regulatory Concerns Impact XRP Trading Volume" [level=4] [ref=e151]
+              - generic [ref=e152]:
+                - generic [ref=e153]: CoinDesk
+                - generic [ref=e154]: •
+                - generic [ref=e155]: 3h ago
+              - generic [ref=e157]: ripple
+          - article [ref=e158]:
+            - generic "positive" [ref=e159]: 📈
+            - generic [ref=e160]:
+              - heading "Solana Network Upgrades Improve Transaction Speed" [level=4] [ref=e161]
+              - generic [ref=e162]:
+                - generic [ref=e163]: DeFi Pulse
+                - generic [ref=e164]: •
+                - generic [ref=e165]: 4h ago
+              - generic [ref=e167]: solana
+          - article [ref=e168]:
+            - generic "neutral" [ref=e169]: 📊
+            - generic [ref=e170]:
+              - 'heading "Market Analysis: Altcoins Show Mixed Performance" [level=4] [ref=e171]'
+              - generic [ref=e172]:
+                - generic [ref=e173]: CryptoAnalytics
+                - generic [ref=e174]: •
+                - generic [ref=e175]: 5h ago
+              - generic [ref=e176]:
+                - generic [ref=e177]: cardano
+                - generic [ref=e178]: polkadot
+                - generic [ref=e179]: avalanche
+```

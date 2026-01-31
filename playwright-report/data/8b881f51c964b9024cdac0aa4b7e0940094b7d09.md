@@ -1,0 +1,342 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - banner [ref=e5]:
+    - generic [ref=e6]:
+      - heading "Crypto Dashboard" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Real-time cryptocurrency monitoring
+    - generic [ref=e9]:
+      - generic [ref=e10]: Live
+      - button "🔄 Refresh" [ref=e12] [cursor=pointer]
+  - generic [ref=e15]:
+    - generic [ref=e16]:
+      - generic [ref=e17]: 💰
+      - generic [ref=e18]:
+        - generic [ref=e19]: Total Market Cap
+        - generic [ref=e20]: $1.90T
+    - generic [ref=e21]:
+      - generic [ref=e22]: 📊
+      - generic [ref=e23]:
+        - generic [ref=e24]: 24h Volume
+        - generic [ref=e25]: $52.24B
+    - generic [ref=e26]:
+      - generic [ref=e27]: ₿
+      - generic [ref=e28]:
+        - generic [ref=e29]: BTC Dominance
+        - generic [ref=e30]: 52.3%
+    - generic [ref=e31]:
+      - generic [ref=e32]: 🪙
+      - generic [ref=e33]:
+        - generic [ref=e34]: Active Assets
+        - generic [ref=e35]: "8"
+  - generic [ref=e36]:
+    - generic [ref=e37]:
+      - heading "📈 Top Gainers" [level=3] [ref=e38]
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - generic [ref=e41]: SOL
+          - generic [ref=e42]: +5.97%
+        - generic [ref=e43]:
+          - generic [ref=e44]: AVAX
+          - generic [ref=e45]: +5.35%
+        - generic [ref=e46]:
+          - generic [ref=e47]: ADA
+          - generic [ref=e48]: +5.08%
+    - generic [ref=e49]:
+      - heading "📉 Top Losers" [level=3] [ref=e50]
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]: DOT
+          - generic [ref=e54]: "-5.54%"
+        - generic [ref=e55]:
+          - generic [ref=e56]: XRP
+          - generic [ref=e57]: "-3.57%"
+        - generic [ref=e58]:
+          - generic [ref=e59]: ETH
+          - generic [ref=e60]: "-1.29%"
+  - generic [ref=e61]:
+    - generic [ref=e62]:
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e66]: 🔍
+          - textbox "Search cryptocurrencies..." [ref=e67]
+        - generic [ref=e68]:
+          - generic [ref=e69]:
+            - generic [ref=e70]: Sort by
+            - combobox [ref=e71] [cursor=pointer]:
+              - option "Market Cap" [selected]
+              - option "Price"
+              - option "24h Change"
+              - option "Volume"
+          - generic [ref=e72]:
+            - generic [ref=e73]: Order
+            - combobox [ref=e74] [cursor=pointer]:
+              - option "Descending" [selected]
+              - option "Ascending"
+          - button "☆ All" [ref=e75] [cursor=pointer]
+        - generic [ref=e76]:
+          - generic [ref=e77]:
+            - generic [ref=e78]: Min Price
+            - spinbutton [ref=e79]
+          - generic [ref=e80]: "-"
+          - generic [ref=e81]:
+            - generic [ref=e82]: Max Price
+            - spinbutton [ref=e83]
+      - generic [ref=e85]:
+        - generic [ref=e87] [cursor=pointer]:
+          - generic [ref=e88]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: BTC
+              - generic [ref=e91]: Bitcoin
+            - button "★" [ref=e92]
+          - generic [ref=e93]:
+            - generic [ref=e94]: $67,500.00
+            - generic [ref=e95]:
+              - generic [ref=e96]: ▲
+              - generic [ref=e97]: 1.88%
+          - img [ref=e99]
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - generic [ref=e103]: Market Cap
+              - generic [ref=e104]: $1.32T
+            - generic [ref=e105]:
+              - generic [ref=e106]: 24h Volume
+              - generic [ref=e107]: $28.50B
+        - generic [ref=e109] [cursor=pointer]:
+          - generic [ref=e110]:
+            - generic [ref=e111]:
+              - generic [ref=e112]: ETH
+              - generic [ref=e113]: Ethereum
+            - button "★" [ref=e114]
+          - generic [ref=e115]:
+            - generic [ref=e116]: $3,450.00
+            - generic [ref=e117]:
+              - generic [ref=e118]: ▼
+              - generic [ref=e119]: "-1.29%"
+          - img [ref=e121]
+          - generic [ref=e123]:
+            - generic [ref=e124]:
+              - generic [ref=e125]: Market Cap
+              - generic [ref=e126]: $415.00B
+            - generic [ref=e127]:
+              - generic [ref=e128]: 24h Volume
+              - generic [ref=e129]: $15.20B
+        - generic [ref=e131] [cursor=pointer]:
+          - generic [ref=e132]:
+            - generic [ref=e133]:
+              - generic [ref=e134]: SOL
+              - generic [ref=e135]: Solana
+            - button "☆" [ref=e136]
+          - generic [ref=e137]:
+            - generic [ref=e138]: $176.135004
+            - generic [ref=e139]:
+              - generic [ref=e140]: ▲
+              - generic [ref=e141]: 5.97%
+          - img [ref=e143]
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: Market Cap
+              - generic [ref=e148]: $78.00B
+            - generic [ref=e149]:
+              - generic [ref=e150]: 24h Volume
+              - generic [ref=e151]: $4.50B
+        - generic [ref=e153] [cursor=pointer]:
+          - generic [ref=e154]:
+            - generic [ref=e155]:
+              - generic [ref=e156]: XRP
+              - generic [ref=e157]: XRP
+            - button "☆" [ref=e158]
+          - generic [ref=e159]:
+            - generic [ref=e160]: $0.54
+            - generic [ref=e161]:
+              - generic [ref=e162]: ▼
+              - generic [ref=e163]: "-3.57%"
+          - img [ref=e165]
+          - generic [ref=e167]:
+            - generic [ref=e168]:
+              - generic [ref=e169]: Market Cap
+              - generic [ref=e170]: $29.00B
+            - generic [ref=e171]:
+              - generic [ref=e172]: 24h Volume
+              - generic [ref=e173]: $1.20B
+        - generic [ref=e175] [cursor=pointer]:
+          - generic [ref=e176]:
+            - generic [ref=e177]:
+              - generic [ref=e178]: ADA
+              - generic [ref=e179]: Cardano
+            - button "☆" [ref=e180]
+          - generic [ref=e181]:
+            - generic [ref=e182]: $0.62
+            - generic [ref=e183]:
+              - generic [ref=e184]: ▲
+              - generic [ref=e185]: 5.08%
+          - img [ref=e187]
+          - generic [ref=e189]:
+            - generic [ref=e190]:
+              - generic [ref=e191]: Market Cap
+              - generic [ref=e192]: $22.00B
+            - generic [ref=e193]:
+              - generic [ref=e194]: 24h Volume
+              - generic [ref=e195]: $890.00M
+        - generic [ref=e197] [cursor=pointer]:
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - generic [ref=e200]: AVAX
+              - generic [ref=e201]: Avalanche
+            - button "☆" [ref=e202]
+          - generic [ref=e203]:
+            - generic [ref=e204]: $42.30
+            - generic [ref=e205]:
+              - generic [ref=e206]: ▲
+              - generic [ref=e207]: 5.35%
+          - img [ref=e209]
+          - generic [ref=e211]:
+            - generic [ref=e212]:
+              - generic [ref=e213]: Market Cap
+              - generic [ref=e214]: $16.80B
+            - generic [ref=e215]:
+              - generic [ref=e216]: 24h Volume
+              - generic [ref=e217]: $780.00M
+        - generic [ref=e219] [cursor=pointer]:
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - generic [ref=e222]: DOT
+              - generic [ref=e223]: Polkadot
+            - button "☆" [ref=e224]
+          - generic [ref=e225]:
+            - generic [ref=e226]: $8.301989
+            - generic [ref=e227]:
+              - generic [ref=e228]: ▼
+              - generic [ref=e229]: "-5.54%"
+          - img [ref=e231]
+          - generic [ref=e233]:
+            - generic [ref=e234]:
+              - generic [ref=e235]: Market Cap
+              - generic [ref=e236]: $11.50B
+            - generic [ref=e237]:
+              - generic [ref=e238]: 24h Volume
+              - generic [ref=e239]: $520.00M
+        - generic [ref=e241] [cursor=pointer]:
+          - generic [ref=e242]:
+            - generic [ref=e243]:
+              - generic [ref=e244]: LINK
+              - generic [ref=e245]: Chainlink
+            - button "☆" [ref=e246]
+          - generic [ref=e247]:
+            - generic [ref=e248]: $18.75
+            - generic [ref=e249]:
+              - generic [ref=e250]: ▲
+              - generic [ref=e251]: 4.75%
+          - img [ref=e253]
+          - generic [ref=e255]:
+            - generic [ref=e256]:
+              - generic [ref=e257]: Market Cap
+              - generic [ref=e258]: $11.00B
+            - generic [ref=e259]:
+              - generic [ref=e260]: 24h Volume
+              - generic [ref=e261]: $650.00M
+    - complementary [ref=e262]:
+      - generic [ref=e264]:
+        - heading "Your Portfolio" [level=3] [ref=e265]
+        - generic [ref=e266]:
+          - generic [ref=e267]:
+            - generic [ref=e268]: Total Value
+            - generic [ref=e269]: $54,522.70
+          - generic [ref=e270]:
+            - generic [ref=e271]: P&L
+            - generic [ref=e272]:
+              - generic [ref=e273]: +$15,622.70
+              - generic [ref=e274]: (+40.16%)
+        - generic [ref=e275]:
+          - generic [ref=e276]:
+            - generic [ref=e277]:
+              - generic [ref=e278]: BTC
+              - generic [ref=e279]: Bitcoin
+            - generic [ref=e280]:
+              - generic [ref=e281]: "0.50"
+              - generic [ref=e282]: "@ $67,500.00"
+            - generic [ref=e283]:
+              - generic [ref=e284]: $33,750.00
+              - generic [ref=e285]: +50.00%
+            - generic [ref=e286]:
+              - button "Buy" [ref=e287] [cursor=pointer]
+              - button "Sell" [ref=e288] [cursor=pointer]
+          - generic [ref=e289]:
+            - generic [ref=e290]:
+              - generic [ref=e291]: ETH
+              - generic [ref=e292]: Ethereum
+            - generic [ref=e293]:
+              - generic [ref=e294]: "5.00"
+              - generic [ref=e295]: "@ $3,450.00"
+            - generic [ref=e296]:
+              - generic [ref=e297]: $17,250.00
+              - generic [ref=e298]: +23.21%
+            - generic [ref=e299]:
+              - button "Buy" [ref=e300] [cursor=pointer]
+              - button "Sell" [ref=e301] [cursor=pointer]
+          - generic [ref=e302]:
+            - generic [ref=e303]:
+              - generic [ref=e304]: SOL
+              - generic [ref=e305]: Solana
+            - generic [ref=e306]:
+              - generic [ref=e307]: "20.00"
+              - generic [ref=e308]: "@ $176.14"
+            - generic [ref=e309]:
+              - generic [ref=e310]: $3,522.70
+              - generic [ref=e311]: +46.78%
+            - generic [ref=e312]:
+              - button "Buy" [ref=e313] [cursor=pointer]
+              - button "Sell" [ref=e314] [cursor=pointer]
+      - generic [ref=e316]:
+        - heading "Latest News" [level=3] [ref=e317]
+        - generic [ref=e318]:
+          - article [ref=e319]:
+            - generic "positive" [ref=e320]: 📈
+            - generic [ref=e321]:
+              - heading "Bitcoin Reaches New Monthly High Amid ETF Inflows" [level=4] [ref=e322]
+              - generic [ref=e323]:
+                - generic [ref=e324]: CryptoNews
+                - generic [ref=e325]: •
+                - generic [ref=e326]: 1h ago
+              - generic [ref=e328]: bitcoin
+          - article [ref=e329]:
+            - generic "positive" [ref=e330]: 📈
+            - generic [ref=e331]:
+              - heading "Ethereum Layer 2 Solutions See Record Activity" [level=4] [ref=e332]
+              - generic [ref=e333]:
+                - generic [ref=e334]: BlockchainToday
+                - generic [ref=e335]: •
+                - generic [ref=e336]: 2h ago
+              - generic [ref=e338]: ethereum
+          - article [ref=e339]:
+            - generic "negative" [ref=e340]: 📉
+            - generic [ref=e341]:
+              - heading "Regulatory Concerns Impact XRP Trading Volume" [level=4] [ref=e342]
+              - generic [ref=e343]:
+                - generic [ref=e344]: CoinDesk
+                - generic [ref=e345]: •
+                - generic [ref=e346]: 3h ago
+              - generic [ref=e348]: ripple
+          - article [ref=e349]:
+            - generic "positive" [ref=e350]: 📈
+            - generic [ref=e351]:
+              - heading "Solana Network Upgrades Improve Transaction Speed" [level=4] [ref=e352]
+              - generic [ref=e353]:
+                - generic [ref=e354]: DeFi Pulse
+                - generic [ref=e355]: •
+                - generic [ref=e356]: 4h ago
+              - generic [ref=e358]: solana
+          - article [ref=e359]:
+            - generic "neutral" [ref=e360]: 📊
+            - generic [ref=e361]:
+              - 'heading "Market Analysis: Altcoins Show Mixed Performance" [level=4] [ref=e362]'
+              - generic [ref=e363]:
+                - generic [ref=e364]: CryptoAnalytics
+                - generic [ref=e365]: •
+                - generic [ref=e366]: 5h ago
+              - generic [ref=e367]:
+                - generic [ref=e368]: cardano
+                - generic [ref=e369]: polkadot
+                - generic [ref=e370]: avalanche
+```

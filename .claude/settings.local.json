@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(tree:*)",
+      "Bash(npm install)",
+      "Bash(npm run test:*)",
+      "Bash(npm run test:coverage:*)",
+      "Bash(npm run test:e2e:*)",
+      "Bash(npx playwright install)",
+      "Bash(if exist node_modules rmdir /s /q node_modules)",
+      "Bash(if exist package-lock.json del package-lock.json)",
+      "Bash(npm run build:ssr:*)",
+      "Bash(timeout 10 npm run start:ssr:*)",
+      "Bash(timeout 5 npm run start:ssr:*)",
+      "Bash(npm test:*)",
+      "Bash(timeout 8 npm run start:ssr:*)",
+      "Bash(npx kill-port 4000)",
+      "Bash(taskkill:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(curl:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
